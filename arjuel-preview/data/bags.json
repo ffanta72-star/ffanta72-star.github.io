@@ -1,0 +1,124 @@
+{
+  "bags": [
+    {
+      "no": 59,
+      "name": "아르주엘 파우치 화이트",
+      "slug": "pouch-white",
+      "color": "화이트",
+      "price": "200,000 (개별문의)",
+      "shipping": {
+        "region": "전국지역",
+        "fee": "3,500원",
+        "period": "1일 ~ 3일"
+      }
+    },
+    {
+      "no": 60,
+      "name": "아르주엘 파우치 블랙",
+      "slug": "pouch-black",
+      "color": "블랙",
+      "price": "200,000 (개별문의)",
+      "shipping": {
+        "region": "전국지역",
+        "fee": "3,500원",
+        "period": "1일 ~ 3일"
+      }
+    },
+    {
+      "no": 61,
+      "name": "아르주엘 미니백 화이트",
+      "slug": "mini-white",
+      "color": "화이트",
+      "price": "500,000원",
+      "shipping": {
+        "region": "전국지역",
+        "fee": "3,500원",
+        "period": "1일 ~ 3일"
+      }
+    },
+    {
+      "no": 62,
+      "name": "아르주엘 미니백 블랙",
+      "slug": "mini-black",
+      "color": "블랙",
+      "price": "500,000원",
+      "shipping": {
+        "region": "전국지역",
+        "fee": "3,500원",
+        "period": "1일 ~ 3일"
+      }
+    },
+    {
+      "no": 63,
+      "name": "아르주엘 가방 S 화이트",
+      "slug": "bag-s-white",
+      "color": "화이트",
+      "price": "1,200,000원",
+      "shipping": {
+        "region": "전국",
+        "fee": "무료",
+        "period": "2일 ~ 5일"
+      }
+    },
+    {
+      "no": 64,
+      "name": "아르주엘 가방 S 블랙",
+      "slug": "bag-s-black",
+      "color": "블랙",
+      "price": "1,200,000원",
+      "shipping": {
+        "region": "전국",
+        "fee": "무료",
+        "period": "2일 ~ 5일"
+      }
+    },
+    {
+      "no": 65,
+      "name": "아르주엘 가방 M 화이트",
+      "slug": "bag-m-white",
+      "color": "화이트",
+      "price": "1,500,000원",
+      "shipping": {
+        "region": "전국",
+        "fee": "무료",
+        "period": "2일 ~ 5일"
+      }
+    },
+    {
+      "no": 66,
+      "name": "아르주엘 가방 M 블랙",
+      "slug": "bag-m-black",
+      "color": "블랙",
+      "price": "1,500,000원",
+      "shipping": {
+        "region": "전국",
+        "fee": "무료",
+        "period": "2일 ~ 5일"
+      }
+    },
+    {
+      "no": 67,
+      "name": "아르주엘 가방 L 화이트",
+      "slug": "bag-l-white",
+      "color": "화이트",
+      "price": "1,800,000원",
+      "shipping": {
+        "region": "전국",
+        "fee": "무료",
+        "period": "2일 ~ 5일"
+      }
+    },
+    {
+      "no": 68,
+      "name": "아르주엘 가방 L 블랙",
+      "slug": "bag-l-black",
+      "color": "블랙",
+      "price": "1,800,000원",
+      "shipping": {
+        "region": "전국",
+        "fee": "무료",
+        "period": "2일 ~ 5일"
+      }
+    }
+  ]
+}
