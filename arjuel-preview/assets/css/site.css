@@ -228,15 +228,3 @@ body.is-pdp .footer { padding-bottom: 96px; }
 .u { text-decoration: underline; text-underline-offset: 2px; margin-left: 6px; }
 .f-mark { margin-top: 16px !important; font-family: var(--latin); letter-spacing: .12em; }
 
-/* PDP wear section (v6) */
-.pdp-wear { border-top: 1px solid var(--line); padding: 72px var(--gutter) 24px; }
-.pdp-wear-head { max-width: 680px; margin: 0 auto 40px; text-align: center; }
-.pdp-wear-head h2 { font-size: 1.05rem; letter-spacing: .08em; color: #1f4e5f; }
-.pdp-wear-list { display: grid; gap: 56px; max-width: 680px; margin: 0 auto; }
-.pdp-wear-list figure { margin: 0; background: var(--plate); }
-.pdp-wear-list img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
-@media (min-width: 900px) {
-  .pdp-wear { padding: 128px var(--gutter) 64px; }
-  .pdp-wear-head { margin-bottom: 72px; }
-  .pdp-wear-list { gap: 120px; }
-}

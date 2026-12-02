@@ -6,6 +6,7 @@
   var s = document.querySelector('[data-slides]'), c = document.querySelector('[data-count]');
   if (s && c) {
     var total = s.children.length;
+    c.textContent = '1 / ' + total;
     s.addEventListener('scroll', function () {
       var i = Math.round(s.scrollLeft / s.clientWidth) + 1; c.textContent = Math.min(i, total) + ' / ' + total;
     }, { passive: true });
