@@ -1,0 +1,195 @@
+{
+ "bags": {
+  "bag-l-black": {
+   "gallery": [
+    "g01.webp",
+    "g02.webp",
+    "g03.webp",
+    "g04.webp",
+    "g05.webp",
+    "g06.webp",
+    "g07.webp",
+    "g08.webp"
+   ],
+   "n_products": 3,
+   "n_closeups": 2
+  },
+  "bag-l-white": {
+   "gallery": [
+    "g01.webp",
+    "g02.webp",
+    "g03.webp",
+    "g04.webp",
+    "g05.webp",
+    "g06.webp",
+    "g07.webp",
+    "g08.webp"
+   ],
+   "n_products": 3,
+   "n_closeups": 2
+  },
+  "bag-m-black": {
+   "gallery": [
+    "g01.webp",
+    "g02.webp",
+    "g03.webp",
+    "g04.webp",
+    "g05.webp",
+    "g06.webp",
+    "g07.webp",
+    "g08.webp"
+   ],
+   "n_products": 3,
+   "n_closeups": 2
+  },
+  "bag-m-white": {
+   "gallery": [
+    "g01.webp",
+    "g02.webp",
+    "g03.webp",
+    "g04.webp",
+    "g05.webp",
+    "g06.webp",
+    "g07.webp",
+    "g08.webp"
+   ],
+   "n_products": 3,
+   "n_closeups": 2
+  },
+  "bag-s-black": {
+   "gallery": [
+    "g01.webp",
+    "g02.webp",
+    "g03.webp",
+    "g04.webp",
+    "g05.webp",
+    "g06.webp",
+    "g07.webp",
+    "g08.webp"
+   ],
+   "n_products": 3,
+   "n_closeups": 2
+  },
+  "bag-s-white": {
+   "gallery": [
+    "g01.webp",
+    "g02.webp",
+    "g03.webp",
+    "g04.webp",
+    "g05.webp",
+    "g06.webp",
+    "g07.webp",
+    "g08.webp"
+   ],
+   "n_products": 3,
+   "n_closeups": 2
+  },
+  "mini-black": {
+   "gallery": [
+    "g01.webp",
+    "g02.webp",
+    "g03.webp",
+    "g04.webp",
+    "g05.webp",
+    "g06.webp",
+    "g07.webp",
+    "g08.webp",
+    "g09.webp"
+   ],
+   "n_products": 4,
+   "n_closeups": 2
+  },
+  "mini-white": {
+   "gallery": [
+    "g01.webp",
+    "g02.webp",
+    "g03.webp",
+    "g04.webp",
+    "g05.webp",
+    "g06.webp",
+    "g07.webp",
+    "g08.webp",
+    "g09.webp"
+   ],
+   "n_products": 4,
+   "n_closeups": 2
+  },
+  "pouch-black": {
+   "gallery": [
+    "g01.webp",
+    "g02.webp",
+    "g03.webp",
+    "g04.webp",
+    "g05.webp",
+    "g06.webp",
+    "g07.webp"
+   ],
+   "n_products": 2,
+   "n_closeups": 2
+  },
+  "pouch-white": {
+   "gallery": [
+    "g01.webp",
+    "g02.webp",
+    "g03.webp",
+    "g04.webp",
+    "g05.webp",
+    "g06.webp",
+    "g07.webp"
+   ],
+   "n_products": 2,
+   "n_closeups": 2
+  }
+ },
+ "art": [
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39",
+  "40",
+  "41",
+  "42",
+  "43",
+  "44",
+  "45",
+  "46",
+  "47",
+  "48",
+  "49",
+  "50",
+  "51",
+  "52",
+  "53",
+  "54",
+  "55",
+  "56",
+  "57",
+  "58"
+ ],
+ "cream": [
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "9"
+ ],
+ "misc": {}
+}
