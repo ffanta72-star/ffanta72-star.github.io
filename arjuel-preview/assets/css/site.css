@@ -228,3 +228,8 @@ body.is-pdp .footer { padding-bottom: 96px; }
 .u { text-decoration: underline; text-underline-offset: 2px; margin-left: 6px; }
 .f-mark { margin-top: 16px !important; font-family: var(--latin); letter-spacing: .12em; }
 
+/* PDP detail (v8): original detail images, seamless */
+.pdp-detail { background: #fff; padding: 32px 0 0; }
+.pdp-detail-in { max-width: 1000px; margin: 0 auto; }
+.pdp-detail-in img { display: block; width: 100%; height: auto; margin: 0; }
+@media (min-width: 900px) { .pdp-detail { padding-top: 64px; } }
