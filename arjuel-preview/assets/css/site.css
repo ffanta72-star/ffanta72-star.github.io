@@ -59,7 +59,7 @@ br.d { display: none; }
 .btn-line { background: transparent; color: var(--ink); }
 .tlink { display: inline-block; font-size: 12.5px; letter-spacing: .12em; padding-bottom: 3px; border-bottom: 1px solid var(--ink); }
 
-/* hero — v12 full-bleed seated model cut (no gold) */
+/* hero — v13 hi-res seated model cut (no gold) */
 .hero { position: relative; background: #ece8e2; overflow: hidden; }
 .hero picture, .hero-img { display: block; width: 100%; }
 .hero-img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center center; background: #ece8e2; }
@@ -93,9 +93,20 @@ br.d { display: none; }
   .hero picture { position: absolute; inset: 0; }
   .hero-img { aspect-ratio: auto; width: 100%; height: 100%; object-fit: cover; object-position: center 48%; max-height: none; }
   .hero-copy { padding: 0 0 48px var(--gutter); max-width: 28rem; }
+  .hero-copy::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: -24px; right: -32px; top: -16px; bottom: -12px;
+    background: radial-gradient(ellipse at 28% 70%, rgba(236,232,226,.78) 0%, rgba(236,232,226,.38) 42%, rgba(236,232,226,0) 74%);
+    pointer-events: none;
+  }
+  .hero-copy .latin {
+    text-shadow: 0 0 8px rgba(236,232,226,.98), 0 0 18px rgba(236,232,226,.9), 0 1px 2px rgba(236,232,226,.95);
+  }
   .hero::after {
-    height: 40%;
-    background: linear-gradient(to top, rgba(236,232,226,.58) 0%, rgba(236,232,226,.2) 52%, rgba(236,232,226,0) 100%);
+    height: 42%;
+    background: linear-gradient(to top, rgba(236,232,226,.62) 0%, rgba(236,232,226,.22) 50%, rgba(236,232,226,0) 100%);
   }
 }
 
